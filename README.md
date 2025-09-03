@@ -18,7 +18,7 @@ A modern, responsive web application that guides users through their career jour
 
 ## Project Overview
 
-Fynally.io is designed to be a life companion platform that supports individuals through every stage of their career development:
+Fynally.io is designed to be a life companion platform that supports individuals through every stage of their career development:m
 - **Student**: Foundational resources and academic support
 - **Learner**: Specialized courses and skill development
 - **Intern**: Practical experience and internship opportunities

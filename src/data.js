@@ -105,3 +105,26 @@ export const employeeResources = [
     count: "Monthly Events"
   }
 ];
+export const successStories = [
+  {
+    id: 1,
+    name: "Jay Kumar Yadav",
+    course: "Computer Science",
+    story:
+      "Fynally.io helped me organize my study schedule and find amazing scholarship opportunities!",
+  },
+  {
+    id: 2,
+    name: "Anjali Sharma",
+    course: "Mechanical Engineering",
+    story:
+      "Thanks to Fynally.io, I found the perfect internship and improved my project management skills!",
+  },
+  {
+    id: 3,
+    name: "Rahul Verma",
+    course: "Electrical Engineering",
+    story:
+      "This platform connected me with mentors who guided me through my career path.",
+  },
+];
